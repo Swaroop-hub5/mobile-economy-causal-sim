@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+# Common names for virtual envs
+env/
+venv/
+.venv/
+.env
+
+# --- Streamlit ---
+# Secrets file (contains passwords/API keys)
+.streamlit/secrets.toml
+# Streamlit config (optional to exclude, but secrets MUST be ignored)
+# .streamlit/config.toml
+
+# --- IDE & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
